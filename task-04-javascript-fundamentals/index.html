@@ -1,12 +1,94 @@
 <!DOCTYPE html>
-<html>
+<!--
+  Task 04: JavaScript Fundamentals - Quan Ly Du Lieu Nhan Vien
+  Mo ta: Tai su dung giao dien tu Task 03, nhung JavaScript ES Modules (js/main.js) de xu ly logic tren Console.
+-->
+<html lang="vi">
 <head>
-<title>Page Title</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Nhân Viên — Task 04 (JavaScript)</title>
+    <link rel="stylesheet" href="../task-03-css-fundamentals/css/style.css">
 </head>
 <body>
+    <div class="app-layout">
+        <header class="app-header">
+            <div class="header-brand">
+                <span class="brand-logo" aria-hidden="true">JS</span>
+                <div>
+                    <h1 class="brand-title">Quản Lý Nhân Viên (Task 04)</h1>
+                    <p class="brand-subtitle">Mở DevTools Console (F12) để xem kết quả thực thi JavaScript</p>
+                </div>
+            </div>
+            <div class="header-user">
+                <div class="user-info">
+                    <span class="user-name">Sang Nguyễn</span>
+                </div>
+                <div class="user-avatar" aria-hidden="true">SN</div>
+            </div>
+        </header>
 
-<h1>My First Heading</h1>
-<p>My first paragraph.</p>
+        <aside class="app-sidebar">
+            <nav class="sidebar-nav" aria-label="Điều hướng chính">
+                <p class="nav-heading">Task 04</p>
+                <ul class="nav-list">
+                    <li><a href="#console-guide" class="nav-link is-active">Hướng dẫn Console</a></li>
+                    <li><a href="#exercises" class="nav-link">Bài 1 – Bài 6</a></li>
+                    <li><a href="#management" class="nav-link">Employee Management</a></li>
+                </ul>
+            </nav>
+        </aside>
 
+        <main class="app-main">
+            <section id="console-guide" class="card">
+                <div class="section-header">
+                    <h2>Kiểm tra kết quả trên Console</h2>
+                    <p>Toàn bộ chương trình đang chạy tự động qua <code>js/main.js</code>.</p>
+                </div>
+                <p class="muted-text">
+                    Nhấn <strong>F12</strong> (hoặc <strong>Ctrl + Shift + I</strong>) &rarr; chọn tab <strong>Console</strong> để xem chi tiết kết quả thực thi.
+                </p>
+            </section>
+
+            <section id="exercises" class="card">
+                <div class="section-header">
+                    <h2>Các bài tập thực hành (Bài 1 – Bài 6)</h2>
+                    <p>Nội dung đã được cài đặt và in kết quả ra Console:</p>
+                </div>
+                <ul class="tag-list">
+                    <li class="tag">Bài 1: Variables &amp; Data Types</li>
+                    <li class="tag">Bài 2: Conditions (Active / Inactive / On Leave)</li>
+                    <li class="tag">Bài 3: Loops (10 nhân viên giả lập)</li>
+                    <li class="tag">Bài 4: Functions (Info, Count, Find, Filter)</li>
+                    <li class="tag">Bài 5: Array &amp; Object</li>
+                    <li class="tag">Bài 6: Array Methods (filter, find, map, every, reduce)</li>
+                </ul>
+            </section>
+
+            <section id="management" class="card">
+                <div class="section-header">
+                    <h2>Bài tập tổng hợp — Employee Data Management</h2>
+                    <p>9 chức năng xử lý dữ liệu nhân viên trong JavaScript:</p>
+                </div>
+                <ol class="muted-text">
+                    <li>Khởi tạo danh sách nhân viên.</li>
+                    <li>Thêm nhân viên mới.</li>
+                    <li>Tìm kiếm nhân viên theo ID.</li>
+                    <li>Cập nhật thông tin nhân viên.</li>
+                    <li>Xóa nhân viên.</li>
+                    <li>Lọc nhân viên theo phòng ban.</li>
+                    <li>Lọc nhân viên theo trạng thái.</li>
+                    <li>Đếm tổng số nhân viên.</li>
+                    <li>Tính tổng và lương trung bình của nhân viên.</li>
+                </ol>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>&copy; 2026 Quản Lý Nhân Viên — Task 04 JavaScript Fundamentals.</p>
+        </footer>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
 </body>
 </html>
