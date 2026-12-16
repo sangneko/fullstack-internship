@@ -11,6 +11,7 @@ Repository lưu trữ mã nguồn thực hành trong quá trình thực tập Fu
 | **Task 02** | Xây dựng trang quản lý nhân viên bằng HTML thuần | High | Done | 100% | 28/11/2026 | [PR #1](https://github.com/sangneko/fullstack-internship/pull/1) | [Demo](https://sangneko.github.io/fullstack-internship/task-02-html-employee-management/) |
 | **Task 03** | CSS Fundamentals: Styling & Layout | High | Done | 100% | 05/12/2026 | [PR #3](https://github.com/sangneko/fullstack-internship/pull/3) | [Demo](https://sangneko.github.io/fullstack-internship/task-03-css-fundamentals/) |
 | **Task 04** | JavaScript Fundamentals: Programming Logic | High | Done | 100% | 09/12/2026 | [PR #4](https://github.com/sangneko/fullstack-internship/pull/4) | [Demo](https://sangneko.github.io/fullstack-internship/task-04-javascript-fundamentals/) |
+| **Task 05** | DOM CRUD + localStorage | High | In Progress | 0% | - | - | [Demo](https://sangneko.github.io/fullstack-internship/task-05-dom-crud-localstorage/) |
 
 ---
 
@@ -41,6 +42,13 @@ Repository lưu trữ mã nguồn thực hành trong quá trình thực tập Fu
 - **Báo cáo trên Notion**:
   - Báo Cáo TASK 04 – JavaScript Fundamentals: Programming Logic (kèm 7 infographic và ảnh kết quả Console).
 
+### Task 05 — DOM CRUD + localStorage
+- **Thư mục**: [`task-05-dom-crud-localstorage/`](https://github.com/sangneko/fullstack-internship/tree/main/task-05-dom-crud-localstorage)
+- **Nội dung thực hành**:
+  - Biến giao diện Employee Management (Task 03) thành ứng dụng web tương tác hoàn chỉnh bằng Vanilla JS (ES Modules).
+  - Thêm / Sửa / Xóa / Tìm kiếm / Lọc nhân viên theo phòng ban & trạng thái; lưu trữ dữ liệu bền vững với `localStorage` (F5 không mất dữ liệu).
+  - Render DOM an toàn bằng `createElement` và `textContent` (chống XSS).
+
 ---
 
 ## 3. Cấu trúc thư mục
@@ -60,6 +68,15 @@ fullstack-internship/
 │       ├── main.js
 │       ├── employees.js
 │       └── employee-functions.js
+├── task-05-dom-crud-localstorage/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── js/
+│       ├── employees.js
+│       ├── storage.js
+│       ├── render.js
+│       └── main.js
 └── README.md
 ```
 
