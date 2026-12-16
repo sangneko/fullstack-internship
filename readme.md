@@ -11,7 +11,7 @@ Repository lưu trữ mã nguồn thực hành trong quá trình thực tập Fu
 | **Task 02** | Xây dựng trang quản lý nhân viên bằng HTML thuần | High | Done | 100% | 28/11/2026 | [PR #1](https://github.com/sangneko/fullstack-internship/pull/1) | [Demo](https://sangneko.github.io/fullstack-internship/task-02-html-employee-management/) |
 | **Task 03** | CSS Fundamentals: Styling & Layout | High | Done | 100% | 05/12/2026 | [PR #3](https://github.com/sangneko/fullstack-internship/pull/3) | [Demo](https://sangneko.github.io/fullstack-internship/task-03-css-fundamentals/) |
 | **Task 04** | JavaScript Fundamentals: Programming Logic | High | Done | 100% | 09/12/2026 | [PR #4](https://github.com/sangneko/fullstack-internship/pull/4) | [Demo](https://sangneko.github.io/fullstack-internship/task-04-javascript-fundamentals/) |
-| **Task 05** | DOM CRUD + localStorage | High | In Progress | 0% | - | - | [Demo](https://sangneko.github.io/fullstack-internship/task-05-dom-crud-localstorage/) |
+| **Task 05** | DOM CRUD + localStorage | High | Done | 100% | 16/12/2026 | [PR #5](https://github.com/sangneko/fullstack-internship/pull/5) | [Demo](https://sangneko.github.io/fullstack-internship/task-05-dom-crud-localstorage/) |
 
 ---
 
