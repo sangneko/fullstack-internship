@@ -1,12 +1,17 @@
+/**
+ * main.js
+ * Diem khoi chay ung dung: ket noi du lieu, render giao dien va lang nghe su kien DOM.
+ */
+
 import { initialEmployees } from "./employees.js";
 import { loadEmployees, saveEmployees } from "./storage.js";
 import { renderEmployees, renderStats } from "./render.js";
 
-// Trang thai ung dung
+// Trang thai ung dung: danh sach nhan vien va ID dang sua (null neu dang them moi)
 let employees = loadEmployees(initialEmployees);
 let editingId = null;
 
-// Cac phan tu DOM
+// Truy xuat cac phan tu DOM can thiet
 const form = document.getElementById("employee-form");
 const formTitle = document.getElementById("form-title");
 const formError = document.getElementById("form-error");
@@ -26,16 +31,26 @@ const filterDepartment = document.getElementById("filter-department");
 const filterStatus = document.getElementById("filter-status");
 const tableBody = document.getElementById("employee-table-body");
 
+/**
+ * Hien thi thong bao loi validate tren form.
+ * @param {string} message
+ */
 function showError(message) {
     formError.textContent = message;
     formError.hidden = false;
 }
 
+/**
+ * An thong bao loi tren form.
+ */
 function clearError() {
     formError.textContent = "";
     formError.hidden = true;
 }
 
+/**
+ * Dua form ve che do Them moi ban dau.
+ */
 function resetFormMode() {
     editingId = null;
     form.reset();
@@ -46,10 +61,20 @@ function resetFormMode() {
     clearError();
 }
 
+/**
+ * Kiem tra dinh dang email hop le.
+ * @param {string} email
+ * @returns {boolean}
+ */
 function isValidEmail(email) {
     return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 }
 
+/**
+ * Kiem tra du lieu nhap tu form (bat buoc, email, trung ma NV khi them moi).
+ * @param {Object} data
+ * @returns {string|null} Chuoi loi hoac null neu hop le
+ */
 function validateEmployeeInput(data) {
     if (!data.id || !data.fullName || !data.email || !data.phone || !data.department || !data.position) {
         return "Vui lòng điền đầy đủ tất cả các trường bắt buộc.";
@@ -57,13 +82,16 @@ function validateEmployeeInput(data) {
     if (!isValidEmail(data.email)) {
         return "Email không đúng định dạng (VD: ten@company.com).";
     }
-    // Kiem tra trung ma NV khi dang them moi
     if (!editingId && employees.some((emp) => emp.id.toLowerCase() === data.id.toLowerCase())) {
         return `Mã nhân viên "${data.id}" đã tồn tại. Vui lòng nhập mã khác.`;
     }
     return null;
 }
 
+/**
+ * Loc danh sach nhan vien theo tu khoa tim kiem, phong ban va trang thai.
+ * @returns {Array<Object>}
+ */
 function getFilteredEmployees() {
     const keyword = searchInput.value.trim().toLowerCase();
     const dept = filterDepartment.value;
@@ -79,12 +107,15 @@ function getFilteredEmployees() {
     });
 }
 
+/**
+ * Cap nhat lai thong ke va bang nhan vien tren giao dien.
+ */
 function refreshUI() {
     renderStats(employees);
     renderEmployees(getFilteredEmployees(), tableBody);
 }
 
-// Xu ly Them / Cap nhat nhan vien
+// Xu ly su kien submit Form (Them moi hoac Cap nhat)
 form.addEventListener("submit", (e) => {
     e.preventDefault();
     clearError();
@@ -106,10 +137,12 @@ form.addEventListener("submit", (e) => {
     }
 
     if (editingId) {
+        // Cap nhat nhan vien dang sua (giu nguyen id)
         employees = employees.map((emp) =>
             emp.id === editingId ? { ...emp, ...employeeData, id: editingId } : emp
         );
     } else {
+        // Them nhan vien moi vao cuoi danh sach
         employees = [...employees, employeeData];
     }
 
@@ -126,7 +159,7 @@ cancelEditBtn.addEventListener("click", () => {
     resetFormMode();
 });
 
-// Xu ly nut Sua / Xoa bang Event Delegation tren tbody
+// Xu ly nut Sua / Xoa bang Event Delegation tren <tbody>
 tableBody.addEventListener("click", (e) => {
     const button = e.target.closest("button[data-action]");
     if (!button) return;
@@ -137,6 +170,7 @@ tableBody.addEventListener("click", (e) => {
         const target = employees.find((emp) => emp.id === id);
         if (!target) return;
 
+        // Dien du lieu nhan vien vao form va khoa o Ma NV
         editingId = target.id;
         idInput.value = target.id;
         idInput.disabled = true;
@@ -168,10 +202,10 @@ tableBody.addEventListener("click", (e) => {
     }
 });
 
-// Xu ly Search & Filter
+// Lang nghe su kien Search & Filter theo thoi gian thuc
 searchInput.addEventListener("input", refreshUI);
 filterDepartment.addEventListener("change", refreshUI);
 filterStatus.addEventListener("change", refreshUI);
 
-// Khoi tao giao dien lan dau
+// Khoi tao giao dien lan dau khi tai trang
 refreshUI();
