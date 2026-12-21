@@ -20,7 +20,8 @@ export function loadEmployees(seedData = []) {
 
     try {
         const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed) && parsed.length > 0) {
+        // Chi can la mang hop le (ke ca mang rong [] khi da xoa het NV) thi giu nguyen, khong seed lai
+        if (Array.isArray(parsed)) {
             return parsed;
         }
         // Neu mang rong hoac sai dinh dang thi khoi tao lai tu du lieu mau

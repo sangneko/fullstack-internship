@@ -151,7 +151,14 @@ form.addEventListener("submit", (e) => {
     refreshUI();
 });
 
+// Khi bam nut "Lam moi" (reset): thoat che do Sua (neu dang sua) va xoa thong bao loi
+// Luu y: khong goi form.reset() trong su kien "reset" de tranh vong lap vo han
 form.addEventListener("reset", () => {
+    editingId = null;
+    idInput.disabled = false;
+    formTitle.textContent = "Thêm Nhân Viên Mới";
+    submitBtn.textContent = "Lưu nhân viên";
+    cancelEditBtn.hidden = true;
     clearError();
 });
 
