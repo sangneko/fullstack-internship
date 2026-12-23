@@ -12,6 +12,7 @@ Repository lưu trữ mã nguồn thực hành trong quá trình thực tập Fu
 | **Task 03** | CSS Fundamentals: Styling & Layout | High | Done | 100% | 05/12/2026 | [PR #3](https://github.com/sangneko/fullstack-internship/pull/3) | [Demo](https://sangneko.github.io/fullstack-internship/task-03-css-fundamentals/) |
 | **Task 04** | JavaScript Fundamentals: Programming Logic | High | Done | 100% | 09/12/2026 | [PR #4](https://github.com/sangneko/fullstack-internship/pull/4) | [Demo](https://sangneko.github.io/fullstack-internship/task-04-javascript-fundamentals/) |
 | **Task 05** | DOM CRUD + localStorage | High | Done | 100% | 16/12/2026 | [PR #5](https://github.com/sangneko/fullstack-internship/pull/5) | [Demo](https://sangneko.github.io/fullstack-internship/task-05-dom-crud-localstorage/) |
+| **Task 07** | React Employee UI (Vite) | High | In Progress | 90% | 23/12/2026 | - | - |
 
 ---
 
@@ -48,6 +49,12 @@ Repository lưu trữ mã nguồn thực hành trong quá trình thực tập Fu
   - Biến giao diện Employee Management (Task 03) thành ứng dụng web tương tác hoàn chỉnh bằng Vanilla JS (ES Modules).
   - Thêm / Sửa / Xóa / Tìm kiếm / Lọc nhân viên theo phòng ban & trạng thái; lưu trữ dữ liệu bền vững với `localStorage` (F5 không mất dữ liệu).
   - Render DOM an toàn bằng `createElement` và `textContent` (chống XSS).
+
+### Task 07 — React Employee UI (Vite)
+- **Thư mục**: [`task-07-react-employee-ui/`](https://github.com/sangneko/fullstack-internship/tree/main/task-07-react-employee-ui)
+- **Nội dung thực hành**:
+  - Viết lại ứng dụng Quản lý Nhân viên bằng React (Vite, JavaScript) và CSS thuần.
+  - Tách component (`Layout`, `Stats`, `EmployeeForm`, `Toolbar`, `EmployeeTable`), lift state lên `App.jsx` bằng `useState` & `props` (không mutate state, controlled form, `.map` với `key={employee.id}`).
 
 ---
 
