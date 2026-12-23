@@ -11,6 +11,7 @@ export default function Toolbar({
   onStatusChange,
 }) {
   return (
+    // Controlled inputs: gia tri va su kien thay doi duoc truyen tu App.jsx qua props
     <div className="toolbar">
       <input
         type="search"

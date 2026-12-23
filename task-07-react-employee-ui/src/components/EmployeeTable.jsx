@@ -35,11 +35,13 @@ export default function EmployeeTable({ employees, onEdit, onDelete }) {
             </tr>
           ) : (
             employees.map((employee, index) => {
+              // Lay nhan va class CSS tuong ung voi trang thai nhan vien
               const statusInfo = STATUS_MAP[employee.status] || {
                 label: employee.status,
                 className: "badge--inactive",
               };
               return (
+                // Dung key={employee.id} de React dinh danh duy nhat tung dong khi render list
                 <tr key={employee.id}>
                   <td>{index + 1}</td>
                   <td>
