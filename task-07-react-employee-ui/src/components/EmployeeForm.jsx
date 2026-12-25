@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 
 const EMPTY_FORM = {
   id: "",
@@ -13,6 +13,7 @@ const EMPTY_FORM = {
 /**
  * EmployeeForm.jsx
  * Controlled form (value + onChange) cho phep Them moi hoac Cap nhat nhan vien.
+ * Chi dung useState va props (khong dung useEffect); App.jsx truyen key de reset form khi doi nhan vien.
  */
 export default function EmployeeForm({
   employees,
@@ -20,18 +21,9 @@ export default function EmployeeForm({
   onSaveEmployee,
   onCancelEdit,
 }) {
-  const [formData, setFormData] = useState(EMPTY_FORM);
+  // Khoi tao formData tu editingEmployee neu dang Sua, nguoc lai la form trong
+  const [formData, setFormData] = useState(editingEmployee || EMPTY_FORM);
   const [error, setError] = useState("");
-
-  // Khi nguoi dung bam Sua, dien du lieu nhan vien vao form
-  useEffect(() => {
-    if (editingEmployee) {
-      setFormData(editingEmployee);
-      setError("");
-    } else {
-      setFormData(EMPTY_FORM);
-    }
-  }, [editingEmployee]);
 
   const isEditing = Boolean(editingEmployee);
 

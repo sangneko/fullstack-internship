@@ -105,7 +105,9 @@ export default function App() {
     <Layout>
       <Stats employees={employees} />
 
+      {/* Dung key theo id nhan vien dang sua de React tu tao lai form voi du lieu moi */}
       <EmployeeForm
+        key={editingEmployee ? editingEmployee.id : "new"}
         employees={employees}
         editingEmployee={editingEmployee}
         onSaveEmployee={handleSaveEmployee}
