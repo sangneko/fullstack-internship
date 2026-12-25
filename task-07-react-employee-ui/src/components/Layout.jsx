@@ -10,7 +10,7 @@ export default function Layout({ children }) {
           <span className="brand-logo" aria-hidden="true">NV</span>
           <div>
             <h1 className="brand-title">Quản Lý Nhân Viên</h1>
-            <p className="brand-subtitle">Task 07 — React Employee UI (Vite)</p>
+            <p className="brand-subtitle">Task 05 — React Employee UI (Vite)</p>
           </div>
         </div>
         <div className="header-user">
@@ -36,7 +36,7 @@ export default function Layout({ children }) {
       <main className="app-main">{children}</main>
 
       <footer className="app-footer">
-        <p>&copy; 2026 Quản Lý Nhân Viên — Task 07 React Employee UI.</p>
+        <p>&copy; 2026 Quản Lý Nhân Viên — Task 05 React Employee UI.</p>
       </footer>
     </div>
   );
