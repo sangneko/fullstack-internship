@@ -12,6 +12,7 @@ Repository lưu trữ mã nguồn thực hành trong quá trình thực tập Fu
 | **Task 03** | CSS Fundamentals: Styling & Layout | High | Done | 100% | 05/12/2026 | [PR #3](https://github.com/sangneko/fullstack-internship/pull/3) | [Demo](https://sangneko.github.io/fullstack-internship/task-03-css-fundamentals/) |
 | **Task 04** | JavaScript Fundamentals: Programming Logic | High | Done | 100% | 09/12/2026 | [PR #4](https://github.com/sangneko/fullstack-internship/pull/4) | [Demo](https://sangneko.github.io/fullstack-internship/task-04-javascript-fundamentals/) |
 | **Task 05** | DOM CRUD + localStorage | High | Done | 100% | 16/12/2026 | [PR #5](https://github.com/sangneko/fullstack-internship/pull/5) | [Demo](https://sangneko.github.io/fullstack-internship/task-05-dom-crud-localstorage/) |
+| **Task 06** | JS Modules Refactor | High | In Progress | - | - | - | [Demo](https://sangneko.github.io/fullstack-internship/task-06-js-modules/) |
 
 ---
 
@@ -49,6 +50,12 @@ Repository lưu trữ mã nguồn thực hành trong quá trình thực tập Fu
   - Thêm / Sửa / Xóa / Tìm kiếm / Lọc nhân viên theo phòng ban & trạng thái; lưu trữ dữ liệu bền vững với `localStorage` (F5 không mất dữ liệu).
   - Render DOM an toàn bằng `createElement` và `textContent` (chống XSS).
 
+### Task 06 — JS Modules Refactor
+- **Thư mục**: [`task-06-js-modules/`](https://github.com/sangneko/fullstack-internship/tree/main/task-06-js-modules)
+- **Nội dung thực hành**:
+  - Giữ nguyên toàn bộ hành vi Task 05, tách code JavaScript thành 7 ES Modules đúng trách nhiệm (`data/employees.js`, `storage.js`, `validate.js`, `filter.js`, `render.js`, `form.js`, `main.js`).
+  - `validate.js` và `filter.js` là pure functions (không đụng DOM).
+
 ---
 
 ## 3. Cấu trúc thư mục
@@ -76,6 +83,20 @@ fullstack-internship/
 │       ├── employees.js
 │       ├── storage.js
 │       ├── render.js
+│       └── main.js
+├── task-06-js-modules/
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   ├── README.md
+│   └── js/
+│       ├── data/
+│       │   └── employees.js
+│       ├── storage.js
+│       ├── validate.js
+│       ├── filter.js
+│       ├── render.js
+│       ├── form.js
 │       └── main.js
 └── README.md
 ```
